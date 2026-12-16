@@ -184,5 +184,7 @@ Full walkthrough: [Pay for the Claude API with USDT](https://teamorouter.com/blo
 
 Подробная инструкция с частыми ошибками: [Как оплатить Claude API в USDT](https://teamorouter.com/ru/blogs/pay-claude-with-usdt?utm_source=github&utm_medium=readme&utm_campaign=b6_claude-api-usdt). Нет USDT — можно оплатить в рублях (СБП, Т-Банк, ЮMoney, SberPay): [Claude Code в России](https://teamorouter.com/ru/blogs/claude-code-in-russia?utm_source=github&utm_medium=readme&utm_campaign=b6_claude-api-usdt).
 
+Готовые конфиги и скрипт проверки протоколов (Claude Code, Codex CLI `wire_api = "responses"`, Gemini 4) с оплатой в рублях: [teamo-lab/claude-code-codex-russia](https://github.com/teamo-lab/claude-code-codex-russia).
+
 ---
 
