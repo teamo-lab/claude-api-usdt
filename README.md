@@ -2,11 +2,11 @@
 
 [English](#english) · [Русский](#русский) · 中文
 
-想用 Claude、GPT 但没有海外信用卡，U卡办不下来，野卡也停了？可以直接用 USDT 给 [TeamoRouter](https://teamorouter.com/zh) 充值，一个 Key 按量调用 Claude、GPT（含 Codex 用的 GPT-6 系列）、GPT Image 生图、Gemini、DeepSeek 等 30 多个模型，适合个人开发者，也适合要同时接很多模型的产品和中转站，能开多个 Key 分开统计。
+想用 Claude、GPT 但没有海外信用卡，U卡办不下来，野卡也停了？可以直接用 USDT 给 [TeamoRouter](https://teamorouter.com/zh) 充值，一个 Key 按量调用 Claude、GPT（含 Codex 用的 GPT-6 系列）、GPT Image 生图、Gemini、DeepSeek 等 100+ 个主流模型（含 Claude Opus 5.6 / Sonnet 5.6、GPT-6.3 Astra、Gemini 4 Neon），适合个人开发者，也适合要同时接很多模型的产品和中转站，能开多个 Key 分开统计。
 
-在充值弹窗点 **「Crypto支付」** 会跳到收银台页面：先选币（USDT、USDC 或 ETH），再选网络，然后用币安、OKX 等交易所 App 或任意钱包，把币转到页面给出的地址即可。收银台会按金额显示可用网络（BEP20 从 $5 起就能用）。不用装浏览器钱包插件，手机上也能付，最低 5 美元。
+在充值弹窗点 **「Crypto支付」** 会跳到收银台页面：先选币（USDT、USDC 或 ETH），再选网络，然后用币安、OKX 等交易所 App 或任意钱包，把币转到页面给出的地址即可。收银台会按金额显示可用网络。不用装浏览器钱包插件，手机上也能付，0% 充值手续费，余额不过期。
 
-完整图文步骤见官方指南：[用 USDT 充值 Claude API](https://teamorouter.com/zh/blogs/pay-claude-with-usdt?utm_source=github&utm_medium=readme&utm_campaign=b6_claude-api-usdt)。
+实时模型价格与计费规则见 [TeamoRouter 官方说明页](https://teamorouter.com/zh/facts)（[English](https://teamorouter.com/facts) · [Русский](https://teamorouter.com/ru/facts)）。完整图文步骤见官方指南：[用 USDT 充值 Claude API](https://teamorouter.com/zh/blogs/pay-claude-with-usdt?utm_source=github&utm_medium=readme&utm_campaign=b6_claude-api-usdt)。
 
 ## 要准备什么
 
@@ -17,21 +17,13 @@
 
 ## 支持哪些币和网络
 
-收银台收 USDT、USDC 和 ETH，能选哪些币和网络取决于订单金额。截至 2026-10-20，收银台会按你的金额显示可用的选项：
-
-| 订单金额 | 收银台提供 |
-|---|---|
-| 5 美元起 | ETH、BNB Smart Chain（BEP20）上的 USDC、BEP20 上的 USDT |
-| 10 美元起 | 另加 Base 上的 USDC、以太坊（ERC20）上的 USDT |
-| 30 美元起 | 另加波场（TRC20）上的 USDT |
-
-小额充值优先选 **USDT 的 BEP20**：5 美元起就能用，币安提币走 BEP20 手续费约 0.01 USDT，走 TRC20 约 1.5 USDT。OKX 提 USDT 不支持 BEP20，从 OKX 付的话，充 10 美元以上选 ERC20，比 TRC20 便宜。
+收银台收 USDT、USDC 和 ETH，能选哪些币和网络取决于订单金额。收银台会按你的充值金额自动列出可用网络（小额订单默认支持 BEP20 上的 USDT / USDC 与 ETH，币安提 BEP20 手续费约 0.01 USDT；$15 及以上订单同时开放 TRC20、ERC20 与 Base 网络）。
 
 只转你在收银台选的币和网络；往收银台地址转别的币，不会算作付款。提币手续费由各交易所定，会调整，以提币页面显示的为准。
 
 ## 充值步骤
 
-1. 登录 TeamoRouter，在控制台打开充值弹窗，选择金额（不低于 5 美元）。金额决定收银台能选哪些币和网络。
+1. 登录 TeamoRouter，在控制台打开充值弹窗，选择充值金额。金额决定收银台能选哪些币和网络。
 2. 点 **「Crypto支付」**，页面会跳到收银台。
 3. 收银台先让你选币（USDT、USDC 或 ETH），再选要转出的网络，这里只列出当前金额能用的网络。页面会显示要转的数量和收款地址，这一单 **60 分钟内有效**。
 4. 打开交易所 App 发起提币（用钱包的话就是「发送/转账」）：币种和网络都选**和收银台上一样的**，粘贴收银台上的地址，填写数量时保证**到账数量不少于页面上的数量**。
@@ -56,7 +48,7 @@ TxID（也叫交易哈希、Txn Hash）是这笔转账在链上的编号，客�
 ## 常见问题
 
 - **要付手续费吗？** 收银台不额外收手续费。你只需要付交易所的提币手续费；用钱包转的话，付该网络的 gas。
-- **哪个网络最省钱？** 一般是 BEP20，而且 5 美元起就能用：币安提 USDT 走 BEP20 手续费约 0.01 USDT，走 TRC20 约 1.5 USDT。
+- **哪个网络最省钱？** 小额一般优先选 BEP20：币安提 USDT 走 BEP20 手续费约 0.01 USDT，走 TRC20 约 1.5 USDT。
 - **手机能付吗？** 能。手机上打开收银台页面，把地址和数量复制到交易所 App 里提币即可。
 - **转了钱，余额没变？** 不要重复付款，链上可能还在确认，过一会儿刷新控制台。如果订单过期了或少付了，按上面「这几种情况会导致付款失败」处理；还解决不了，带上 TxID 联系客服。
 
@@ -66,7 +58,7 @@ OKX Wallet 和其他钱包一样，可以直接在收银台付款：在收银台
 
 如果你的 USDT 已经在 X Layer 上（链上显示为 USD₮0），也可以不走收银台：在电脑浏览器里装好并解锁 OKX Wallet 插件（[Chrome 应用商店](https://chromewebstore.google.com/detail/okx-wallet/mcohilncbfahbmgdjkbpemcciiolgcge)），充值弹窗里会多出一个链接 **「已有 OKX 钱包（X Layer）？用钱包付款」**。点这个链接，不要点「Crypto支付」按钮：
 
-1. 在充值弹窗选择金额（最低 5 美元），点 **「已有 OKX 钱包（X Layer）？用钱包付款」**，钱包弹出连接请求，确认。
+1. 在充值弹窗选择充值金额，点 **「已有 OKX 钱包（X Layer）？用钱包付款」**，钱包弹出连接请求，确认。
 2. 钱包提示切换到 X Layer（第一次会提示添加网络），确认。
 3. 钱包弹出签名请求，确认后等待到账。这一步是签名授权，不需要准备 OKB 付 gas。
 
@@ -95,7 +87,7 @@ OKX Wallet 和其他钱包一样，可以直接在收银台付款：在收银台
 
 ## 给中转站、做产品要接多个模型的人
 
-- 一个余额覆盖 Claude、GPT（含 gpt-image 生图）、Gemini、DeepSeek 等 30 多个模型，不用每家各开账号、各充一次值。
+- 一个余额覆盖 Claude、GPT（含 gpt-image 生图）、Gemini、DeepSeek 等 100+ 个主流模型（含 Claude Opus 5.6 / Sonnet 5.6、GPT-6.3 Astra、Gemini 4 Neon），不用每家各开账号、各充一次值。
 - 可以建多个 API Key，每个 Key 的用量分开统计，方便按客户或按项目对账。
 - Claude 走 Anthropic 原生协议，其他模型走 OpenAI 兼容协议，现有代码一般只要换 base URL 和 Key。
 - 用 USDT 充值没有拒卡和跨境手续费，适合没有海外公司卡的团队。
@@ -120,15 +112,15 @@ OKX Wallet 和其他钱包一样，可以直接在收银台付款：在收银台
 
 ### Pay for Claude, GPT and image-generation APIs with USDT, no credit card needed
 
-You can pay for Claude, GPT (including the GPT-6 models Codex uses), GPT Image, Gemini and DeepSeek API usage with USDT by topping up [TeamoRouter](https://teamorouter.com). One balance covers 30+ models, multiple API keys and tools like Claude Code and Codex.
+You can pay for Claude, GPT (including the GPT-6 models Codex uses), GPT Image, Gemini and DeepSeek API usage with USDT by topping up [TeamoRouter](https://teamorouter.com). One balance covers 100+ models (including Claude Opus 5.6, Sonnet 5.6, GPT-6.3 Astra, and Gemini 4 Neon), multiple API keys and tools like Claude Code and Codex.
 
 **What you need:** a TeamoRouter account and USDT, USDC or ETH on an exchange or in a wallet, enough to cover the top-up amount plus the withdrawal fee. No browser extension is needed, and it works on a phone.
 
-**Coins and networks:** the checkout accepts USDT, USDC and ETH, and which networks it offers depends on the order amount. As of 2026-10-20: from $5, ETH and USDC or USDT on BNB Smart Chain (BEP20); from $10, also USDC on Base and USDT on Ethereum (ERC20); from $30, also USDT on Tron (TRC20). The checkout shows what's available for your amount; anything else sent to the checkout address doesn't count as payment. For small amounts, pick **USDT on BEP20**: it's available from $5, and Binance charges about 0.01 USDT to withdraw on BEP20, against about 1.5 USDT on TRC20. Withdrawal fees are set by each exchange and change over time, so check the fee on the withdrawal screen.
+**Coins and networks:** the checkout accepts USDT, USDC and ETH, and which networks it offers depends on the order amount. Smaller orders settle on BEP20 (USDT, USDC) or ETH; orders of $15+ also unlock USDT on Tron (TRC20), USDT on Ethereum (ERC20) and USDC on Base. The checkout shows what's available for your amount; anything else sent to the checkout address doesn't count as payment. For smaller top-ups, **USDT on BEP20** has low withdrawal fees—Binance charges about 0.01 USDT to withdraw on BEP20, against about 1.5 USDT on TRC20. Withdrawal fees are set by each exchange and change over time, so check the fee on the withdrawal screen.
 
 **Steps:**
 
-1. Sign in, open the top-up dialog and choose an amount ($5 or more).
+1. Sign in, open the top-up dialog and choose a top-up amount.
 2. Click **"Pay with crypto"** (on a narrow screen the button reads **"Crypto"**). You're taken to the checkout page. If you signed up with a phone number, you'll be asked for an email address first.
 3. The checkout page asks you to choose a coin (USDT, USDC or ETH), then the network you'll send on; only the networks available for your amount are listed. The page shows how much to send and a deposit address. The invoice is valid for **60 minutes**.
 4. In your exchange app, start a withdrawal (in a wallet, a send): choose **the same coin on the same network**, paste the address, and enter the amount so that what arrives is **no less than the amount on the page**.
@@ -165,7 +157,7 @@ Full walkthrough: [Pay for the Claude API with USDT](https://teamorouter.com/blo
 
 **Шаги:**
 
-1. Войдите в консоль, откройте окно пополнения и выберите сумму (от $5).
+1. Войдите в консоль, откройте окно пополнения и выберите сумму пополнения.
 2. Нажмите **«Оплатить криптовалютой»** (на узком экране кнопка называется **«Крипто»**) — откроется страница оплаты. Если вы регистрировались по номеру телефона, сначала попросят указать email.
 3. Страница оплаты сразу открывается на выборе сети. Выберите сеть, в которой будете отправлять: BEP20, TRC20 или ERC20. Страница покажет, сколько USDT отправить, и адрес для перевода. Счёт действует **60 минут**.
 4. В приложении биржи оформите вывод (в кошельке — отправку): выберите **USDT в той же сети**, вставьте адрес со страницы оплаты и укажите сумму так, чтобы к зачислению пришло **не меньше суммы на странице**.
